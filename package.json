@@ -1,0 +1,9 @@
+{
+  "name": "metroville-bot",
+  "version": "1.0.0",
+  "description": "Bot do servidor Metroville RP",
+  "main": "index.js",
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
